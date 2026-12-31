@@ -1,0 +1,2104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyTrack Pro — Technical & GK Tracker</title>
+  <meta name="theme-color" content="#4f46e5" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="StudyTrack" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20192%20192%22%3E%3Crect%20width%3D%22192%22%20height%3D%22192%22%20rx%3D%2244%22%20fill%3D%22%234f46e5%22/%3E%3Cpath%20d%3D%22M52%2058c0-6%205-11%2011-11h25c8%200%2016%204%2021%2010%205-6%2013-10%2021-10h25c6%200%2011%205%2011%2011v76c0%206-5%2011-11%2011h-25c-8%200-16%203-21%209-5-6-13-9-21-9H63c-6%200-11-5-11-11V58z%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%2210%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M109%2057v88%22%20stroke%3D%22%23fff%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M74%2088l10%2010%2018-20%22%20fill%3D%22none%22%20stroke%3D%22%2334d399%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20192%20192%22%3E%3Crect%20width%3D%22192%22%20height%3D%22192%22%20rx%3D%2244%22%20fill%3D%22%234f46e5%22/%3E%3Cpath%20d%3D%22M52%2058c0-6%205-11%2011-11h25c8%200%2016%204%2021%2010%205-6%2013-10%2021-10h25c6%200%2011%205%2011%2011v76c0%206-5%2011-11%2011h-25c-8%200-16%203-21%209-5-6-13-9-21-9H63c-6%200-11-5-11-11V58z%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%2210%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M109%2057v88%22%20stroke%3D%22%23fff%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M74%2088l10%2010%2018-20%22%20fill%3D%22none%22%20stroke%3D%22%2334d399%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E" />
+  <link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%20%22StudyTrack%20Pro%22%2C%20%22short_name%22%3A%20%22StudyTrack%22%2C%20%22description%22%3A%20%22Daily%20Technical%20%26%20GK%20Tracker%20with%203rd%20%26%207th%20Day%20Revision%20Reminders%22%2C%20%22start_url%22%3A%20%22.%22%2C%20%22display%22%3A%20%22standalone%22%2C%20%22background_color%22%3A%20%22%23f8fafc%22%2C%20%22theme_color%22%3A%20%22%234f46e5%22%2C%20%22icons%22%3A%20%5B%7B%22src%22%3A%20%22data%3Aimage/svg%2Bxml%3Bcharset%3Dutf-8%2C%253Csvg%2520xmlns%253D%2522http%253A//www.w3.org/2000/svg%2522%2520viewBox%253D%25220%25200%2520192%2520192%2522%253E%253Crect%2520width%253D%2522192%2522%2520height%253D%2522192%2522%2520rx%253D%252244%2522%2520fill%253D%2522%25234f46e5%2522/%253E%253Cpath%2520d%253D%2522M52%252058c0-6%25205-11%252011-11h25c8%25200%252016%25204%252021%252010%25205-6%252013-10%252021-10h25c6%25200%252011%25205%252011%252011v76c0%25206-5%252011-11%252011h-25c-8%25200-16%25203-21%25209-5-6-13-9-21-9H63c-6%25200-11-5-11-11V58z%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%2523fff%2522%2520stroke-width%253D%252210%2522%2520stroke-linejoin%253D%2522round%2522/%253E%253Cpath%2520d%253D%2522M109%252057v88%2522%2520stroke%253D%2522%2523fff%2522%2520stroke-width%253D%252210%2522%2520stroke-linecap%253D%2522round%2522/%253E%253Cpath%2520d%253D%2522M74%252088l10%252010%252018-20%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%252334d399%2522%2520stroke-width%253D%252210%2522%2520stroke-linecap%253D%2522round%2522%2520stroke-linejoin%253D%2522round%2522/%253E%253C/svg%253E%22%2C%20%22sizes%22%3A%20%22192x192%22%2C%20%22type%22%3A%20%22image/svg%2Bxml%22%2C%20%22purpose%22%3A%20%22any%20maskable%22%7D%5D%7D" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .tab-active {
+      background-color: #4f46e5;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+    }
+    .glass-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    .toast-enter {
+      animation: slideUp 0.25s ease-out forwards;
+    }
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Custom scrollbar for clean tables */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .safe-bottom { padding-bottom: max(0.5rem, env(safe-area-inset-bottom)); }
+    .mobile-nav-active { color: #4f46e5; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Top Header -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white shrink-0 shadow-sm">
+          <i data-lucide="book-open-check" class="w-5 h-5"></i>
+        </div>
+        <div class="min-w-0">
+          <h1 class="text-base sm:text-lg font-bold tracking-tight text-slate-900 truncate">StudyTrack Pro</h1>
+          <p class="text-[11px] sm:text-xs text-slate-500 hidden sm:block">Technical &amp; GK Daily Tracker • 3rd &amp; 7th Day Revision</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <button id="btnSyncPill" type="button" title="Phone & Tablet Sync" class="inline-flex items-center gap-1 px-2 sm:px-2.5 py-1.5 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-[11px] font-semibold text-slate-600 transition cursor-pointer">
+          <span id="syncDot" class="w-2 h-2 rounded-full bg-slate-400"></span>
+          <span id="syncPillLabel" class="hidden sm:inline">Local</span>
+        </button>
+        <button id="btnQuickAddHeader" type="button" class="inline-flex items-center gap-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold px-3 sm:px-4 py-2 rounded-xl transition cursor-pointer shadow-sm">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span>Add Log</span>
+        </button>
+        <button id="btnSettingsOpen" type="button" title="Settings, Sync & Backup" class="p-2 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-600 transition cursor-pointer">
+          <i data-lucide="settings" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Navigation Tabs (Desktop & Tablet) -->
+    <div class="hidden sm:block max-w-6xl mx-auto px-4 sm:px-6 pb-2.5 pt-1 overflow-x-auto no-scrollbar">
+      <nav class="flex items-center gap-1.5 min-w-max" aria-label="Main Tabs">
+        <button type="button" data-tab="dashboard" class="nav-tab tab-active inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer">
+          <i data-lucide="layout-dashboard" class="w-4 h-4"></i>
+          <span>Dashboard</span>
+        </button>
+        <button type="button" data-tab="revisions" class="nav-tab inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:bg-slate-100 transition cursor-pointer">
+          <i data-lucide="bell-ring" class="w-4 h-4"></i>
+          <span>Revisions</span>
+          <span id="navRevBadge" class="hidden ml-0.5 px-1.5 py-0.5 text-[10px] font-bold rounded-full bg-rose-500 text-white">0</span>
+        </button>
+        <button type="button" data-tab="history" class="nav-tab inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:bg-slate-100 transition cursor-pointer">
+          <i data-lucide="history" class="w-4 h-4"></i>
+          <span>Study Log</span>
+        </button>
+        <button type="button" data-tab="timer" class="nav-tab inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:bg-slate-100 transition cursor-pointer">
+          <i data-lucide="timer" class="w-4 h-4"></i>
+          <span>Focus Timer</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-4 sm:py-6 pb-24 sm:pb-6 flex-1 space-y-5">
+
+    <!-- Due Today Revision Alert Banner -->
+    <div id="revisionBanner" class="hidden glass-card border-amber-300 bg-amber-50/90 p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="flex items-start sm:items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+          <i data-lucide="alarm-clock" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <p id="bannerTitle" class="text-sm font-bold text-amber-900">Revision Reminder!</p>
+          <p id="bannerSub" class="text-xs text-amber-800">Aaj aapke kuch topics ka Day-3 ya Day-7 revision due hai.</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="btnBannerGoRev" type="button" class="px-3 py-1.5 bg-amber-600 hover:bg-amber-700 text-white text-xs font-semibold rounded-lg transition cursor-pointer">
+          View Revisions
+        </button>
+        <button id="btnDownloadAllIcs" type="button" class="px-3 py-1.5 bg-white hover:bg-amber-100 text-amber-900 border border-amber-300 text-xs font-semibold rounded-lg transition cursor-pointer">
+          Export Calendar (.ics)
+        </button>
+      </div>
+    </div>
+
+    <!-- Empty Welcome Helper -->
+    <div id="sampleDataBanner" class="hidden glass-card border-indigo-200 bg-indigo-50/70 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="flex items-start gap-3">
+        <div class="w-9 h-9 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center shrink-0">
+          <i data-lucide="sparkles" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <p class="text-sm font-bold text-indigo-950">Welcome! Shuru karne ke liye ready hai</p>
+          <p class="text-xs text-indigo-800">Neeche apna pehla Technical ya GK topic add karein — Day-3 aur Day-7 revision reminder automatically ban jayega.</p>
+        </div>
+      </div>
+      <button id="btnLoadSample" type="button" class="shrink-0 px-3.5 py-2 bg-white hover:bg-indigo-100 text-indigo-700 border border-indigo-200 text-xs font-semibold rounded-xl transition cursor-pointer">
+        Load Demo Entries
+      </button>
+    </div>
+
+    <!-- TAB 1: DASHBOARD -->
+    <section id="tab-dashboard" class="space-y-5">
+      <!-- KPI Cards -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        <!-- Today Time -->
+        <div class="glass-card p-4 flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Aaj Ka Time</span>
+            <span class="w-7 h-7 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center">
+              <i data-lucide="clock" class="w-4 h-4"></i>
+            </span>
+          </div>
+          <div>
+            <p id="kpiTodayTime" class="text-xl sm:text-2xl font-extrabold text-slate-900">0h 0m</p>
+            <div class="mt-2">
+              <div class="flex justify-between text-[11px] text-slate-500 mb-1">
+                <span>Goal: <strong id="kpiGoalLabel">4h</strong></span>
+                <span id="kpiGoalPct">0%</span>
+              </div>
+              <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                <div id="kpiGoalBar" class="h-full bg-indigo-600 rounded-full transition-all duration-500" style="width: 0%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Total Time -->
+        <div class="glass-card p-4 flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Total Study</span>
+            <span class="w-7 h-7 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center">
+              <i data-lucide="trending-up" class="w-4 h-4"></i>
+            </span>
+          </div>
+          <div>
+            <p id="kpiTotalTime" class="text-xl sm:text-2xl font-extrabold text-slate-900">0h 0m</p>
+            <p id="kpiSplitTime" class="text-[11px] text-slate-500 mt-1.5 truncate">Tech: 0h • GK: 0h</p>
+          </div>
+        </div>
+
+        <!-- Due Revisions -->
+        <div class="glass-card p-4 flex flex-col justify-between cursor-pointer hover:border-amber-300 transition" id="cardDueRevs">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Revise Due</span>
+            <span class="w-7 h-7 rounded-lg bg-rose-50 text-rose-600 flex items-center justify-center">
+              <i data-lucide="bell" class="w-4 h-4"></i>
+            </span>
+          </div>
+          <div>
+            <p id="kpiDueRevs" class="text-xl sm:text-2xl font-extrabold text-slate-900">0</p>
+            <p id="kpiDueSub" class="text-[11px] text-slate-500 mt-1.5">Day-3 &amp; Day-7 pending</p>
+          </div>
+        </div>
+
+        <!-- Streak & Topics -->
+        <div class="glass-card p-4 flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Study Streak</span>
+            <span class="w-7 h-7 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center">
+              <i data-lucide="flame" class="w-4 h-4"></i>
+            </span>
+          </div>
+          <div>
+            <p id="kpiStreak" class="text-xl sm:text-2xl font-extrabold text-slate-900">0 Days</p>
+            <p id="kpiTopicsCount" class="text-[11px] text-slate-500 mt-1.5">0 topics covered</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Charts Row -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <div class="glass-card p-4 sm:p-5 lg:col-span-2">
+          <div class="flex items-center justify-between mb-3">
+            <div>
+              <h2 class="text-sm sm:text-base font-bold text-slate-900">Last 7 Days Progress</h2>
+              <p class="text-xs text-slate-500">Daily minutes split — Technical vs GK</p>
+            </div>
+            <span id="weeklyTotalBadge" class="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold">0h 0m this week</span>
+          </div>
+          <div class="relative h-64">
+            <canvas id="weeklyChart"></canvas>
+          </div>
+        </div>
+
+        <div class="glass-card p-4 sm:p-5 flex flex-col">
+          <div class="mb-3">
+            <h2 class="text-sm sm:text-base font-bold text-slate-900">Subject Balance</h2>
+            <p class="text-xs text-slate-500">Total Technical vs GK share</p>
+          </div>
+          <div class="relative h-52 flex-1">
+            <canvas id="splitChart"></canvas>
+          </div>
+          <div class="grid grid-cols-2 gap-2 mt-3 pt-3 border-t border-slate-100 text-center">
+            <div>
+              <p class="text-[11px] text-slate-500 flex items-center justify-center gap-1">
+                <span class="w-2.5 h-2.5 rounded-full bg-indigo-600 inline-block"></span> Technical
+              </p>
+              <p id="legendTech" class="text-xs font-bold text-slate-800 mt-0.5">0h 0m</p>
+            </div>
+            <div>
+              <p class="text-[11px] text-slate-500 flex items-center justify-center gap-1">
+                <span class="w-2.5 h-2.5 rounded-full bg-teal-500 inline-block"></span> GK
+              </p>
+              <p id="legendGk" class="text-xs font-bold text-slate-800 mt-0.5">0h 0m</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Add Inline + Today's Revisions Preview -->
+      <div class="grid grid-cols-1 lg:grid-cols-5 gap-4">
+        <!-- Quick Inline Log Form -->
+        <div class="glass-card p-4 sm:p-5 lg:col-span-3">
+          <div class="flex items-center justify-between mb-3.5">
+            <h2 class="text-sm sm:text-base font-bold text-slate-900 flex items-center gap-2">
+              <i data-lucide="pen-line" class="w-4 h-4 text-indigo-600"></i>
+              <span>Aaj Kya Padha? (Quick Update)</span>
+            </h2>
+          </div>
+          <form id="quickLogForm" class="space-y-3.5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Subject</label>
+                <div class="grid grid-cols-2 gap-1.5 bg-slate-100 p-1 rounded-xl">
+                  <button type="button" data-cat="Technical" class="cat-toggle py-1.5 rounded-lg text-xs font-bold bg-white text-indigo-700 shadow-sm cursor-pointer transition">Technical</button>
+                  <button type="button" data-cat="GK" class="cat-toggle py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-slate-900 cursor-pointer transition">GK</button>
+                </div>
+                <input type="hidden" id="formCategory" value="Technical" />
+              </div>
+              <div>
+                <label for="formDate" class="block text-xs font-semibold text-slate-700 mb-1">Date</label>
+                <input id="formDate" type="date" required class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-white" />
+              </div>
+            </div>
+
+            <div>
+              <label for="formTopic" class="block text-xs font-semibold text-slate-700 mb-1">Topic / Chapter Name</label>
+              <input id="formTopic" type="text" required placeholder="e.g., DBMS Normalization, Polity Fundamental Rights..." class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-white" />
+            </div>
+
+            <div>
+              <div class="flex items-center justify-between mb-1">
+                <label class="text-xs font-semibold text-slate-700">Study Time (Kitna time padha)</label>
+                <div class="flex items-center gap-1 flex-wrap">
+                  <button type="button" data-mins="30" class="preset-min px-2 py-0.5 text-[11px] font-semibold bg-slate-100 hover:bg-indigo-100 hover:text-indigo-700 rounded-md cursor-pointer transition">30m</button>
+                  <button type="button" data-mins="60" class="preset-min px-2 py-0.5 text-[11px] font-semibold bg-slate-100 hover:bg-indigo-100 hover:text-indigo-700 rounded-md cursor-pointer transition">1h</button>
+                  <button type="button" data-mins="90" class="preset-min px-2 py-0.5 text-[11px] font-semibold bg-slate-100 hover:bg-indigo-100 hover:text-indigo-700 rounded-md cursor-pointer transition">1.5h</button>
+                  <button type="button" data-mins="120" class="preset-min px-2 py-0.5 text-[11px] font-semibold bg-slate-100 hover:bg-indigo-100 hover:text-indigo-700 rounded-md cursor-pointer transition">2h</button>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-3">
+                <div class="relative">
+                  <input id="formHours" type="number" min="0" max="24" value="1" class="w-full px-3 py-2 pr-12 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-white" />
+                  <span class="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-slate-400 font-medium">hrs</span>
+                </div>
+                <div class="relative">
+                  <input id="formMinutes" type="number" min="0" max="59" value="0" class="w-full px-3 py-2 pr-12 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-white" />
+                  <span class="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-slate-400 font-medium">min</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div class="sm:col-span-2">
+                <label for="formNotes" class="block text-xs font-semibold text-slate-700 mb-1">Key Notes / Revision Points (Optional)</label>
+                <input id="formNotes" type="text" placeholder="Short summary ya important formulas..." class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-white" />
+              </div>
+              <div>
+                <label for="formConfidence" class="block text-xs font-semibold text-slate-700 mb-1">Confidence</label>
+                <select id="formConfidence" class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-white">
+                  <option value="Strong">Strong</option>
+                  <option value="Medium" selected>Medium</option>
+                  <option value="Weak">Needs Revision</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-1">
+              <p id="autoRevPreview" class="text-[11px] text-slate-500 flex items-center gap-1">
+                <i data-lucide="calendar-clock" class="w-3.5 h-3.5 text-indigo-500"></i>
+                <span>Auto reminders will be set for Day-3 &amp; Day-7</span>
+              </p>
+              <button type="submit" class="inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition cursor-pointer shadow-sm">
+                <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                <span>Save &amp; Schedule Reminders</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Due Revisions Mini Queue -->
+        <div class="glass-card p-4 sm:p-5 lg:col-span-2 flex flex-col">
+          <div class="flex items-center justify-between mb-3">
+            <h2 class="text-sm sm:text-base font-bold text-slate-900">Revision Queue</h2>
+            <button id="btnViewAllRevs" type="button" class="text-xs font-semibold text-indigo-600 hover:text-indigo-800 cursor-pointer">View all →</button>
+          </div>
+          <div id="miniRevList" class="space-y-2.5 flex-1"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: REVISIONS (3rd & 7th Day Reminder Hub) -->
+    <section id="tab-revisions" class="hidden space-y-4">
+      <div class="glass-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h2 class="text-base sm:text-lg font-bold text-slate-900 flex items-center gap-2">
+            <i data-lucide="bell-ring" class="w-5 h-5 text-indigo-600"></i>
+            <span>Spaced Revision Reminders (3rd &amp; 7th Day)</span>
+          </h2>
+          <p class="text-xs text-slate-500 mt-0.5">Har padhe hue topic ka Day-3 aur Day-7 revision automatically track hota hai. Phone notification ke liye Calendar button use karein.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 shrink-0">
+          <button id="btnEnableBrowserNotif" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 cursor-pointer transition">
+            <i data-lucide="bell" class="w-3.5 h-3.5"></i>
+            <span>Browser Alert</span>
+          </button>
+          <button id="btnExportAllIcsRev" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white cursor-pointer transition shadow-sm">
+            <i data-lucide="calendar-plus" class="w-3.5 h-3.5"></i>
+            <span>Export All (.ics)</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Revision Filter Pills -->
+      <div class="flex items-center gap-2 flex-wrap">
+        <button type="button" data-revfilter="due" class="rev-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-indigo-600 text-white cursor-pointer transition">Due &amp; Overdue</button>
+        <button type="button" data-revfilter="upcoming" class="rev-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-50 cursor-pointer transition">Upcoming</button>
+        <button type="button" data-revfilter="completed" class="rev-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-50 cursor-pointer transition">Completed</button>
+        <button type="button" data-revfilter="all" class="rev-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-50 cursor-pointer transition">All</button>
+      </div>
+
+      <div id="revisionListContainer" class="space-y-3"></div>
+    </section>
+
+    <!-- TAB 3: STUDY LOG / HISTORY -->
+    <section id="tab-history" class="hidden space-y-4">
+      <div class="glass-card p-4 sm:p-5 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 class="text-base sm:text-lg font-bold text-slate-900">Complete Study Log</h2>
+            <p id="historySummaryText" class="text-xs text-slate-500">0 entries • 0h 0m total</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="btnExportCsv" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 cursor-pointer transition">
+              <i data-lucide="download" class="w-3.5 h-3.5"></i>
+              <span>Export CSV</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+          <div class="relative sm:col-span-2">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+            <input id="historySearch" type="text" placeholder="Search topic ya notes..." class="w-full pl-9 pr-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-white" />
+          </div>
+          <select id="historyCatFilter" class="px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-white">
+            <option value="ALL">All Subjects (Tech + GK)</option>
+            <option value="Technical">Technical Only</option>
+            <option value="GK">GK Only</option>
+          </select>
+        </div>
+
+        <!-- Table / List -->
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse min-w-[680px]">
+            <thead>
+              <tr class="border-b border-slate-200 text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                <th class="py-2.5 px-2">Date</th>
+                <th class="py-2.5 px-2">Subject</th>
+                <th class="py-2.5 px-2">Topic &amp; Notes</th>
+                <th class="py-2.5 px-2">Time</th>
+                <th class="py-2.5 px-2">Day-3 Rev</th>
+                <th class="py-2.5 px-2">Day-7 Rev</th>
+                <th class="py-2.5 px-2 text-right">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="historyTableBody" class="divide-y divide-slate-100 text-sm"></tbody>
+          </table>
+        </div>
+        <div id="historyEmptyState" class="hidden py-10 text-center text-slate-400 text-sm">
+          Koi entry nahi mili. Apna pehla study log add karein!
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: FOCUS TIMER -->
+    <section id="tab-timer" class="hidden">
+      <div class="max-w-xl mx-auto glass-card p-6 sm:p-8 text-center space-y-6">
+        <div>
+          <h2 class="text-lg font-bold text-slate-900">Focus Study Timer</h2>
+          <p class="text-xs text-slate-500 mt-1">Study session track karein aur seedha Daily Log mein save karein</p>
+        </div>
+
+        <!-- Mode Toggle -->
+        <div class="inline-flex bg-slate-100 p-1 rounded-xl">
+          <button type="button" data-tmode="stopwatch" class="timer-mode-btn px-4 py-1.5 rounded-lg text-xs font-bold bg-white text-indigo-700 shadow-sm cursor-pointer transition">Stopwatch</button>
+          <button type="button" data-tmode="pomodoro" class="timer-mode-btn px-4 py-1.5 rounded-lg text-xs font-bold text-slate-600 cursor-pointer transition">Countdown</button>
+        </div>
+
+        <!-- Countdown Presets -->
+        <div id="countdownPresets" class="hidden flex items-center justify-center gap-2 flex-wrap">
+          <button type="button" data-cd="25" class="cd-preset px-3 py-1 rounded-lg text-xs font-semibold border border-slate-200 hover:bg-indigo-50 hover:text-indigo-700 cursor-pointer">25 min</button>
+          <button type="button" data-cd="45" class="cd-preset px-3 py-1 rounded-lg text-xs font-semibold border border-slate-200 hover:bg-indigo-50 hover:text-indigo-700 cursor-pointer">45 min</button>
+          <button type="button" data-cd="60" class="cd-preset px-3 py-1 rounded-lg text-xs font-semibold border border-slate-200 hover:bg-indigo-50 hover:text-indigo-700 cursor-pointer">60 min</button>
+        </div>
+
+        <!-- Timer Display -->
+        <div class="py-6 rounded-2xl bg-slate-50 border border-slate-200/80">
+          <p id="timerDisplay" class="text-5xl sm:text-6xl font-extrabold tracking-tight text-slate-900 tabular-nums">00:00:00</p>
+          <p id="timerStatusLabel" class="text-xs text-slate-500 mt-2">Ready to start</p>
+        </div>
+
+        <!-- Timer Controls -->
+        <div class="flex items-center justify-center gap-3">
+          <button id="btnTimerStartPause" type="button" class="inline-flex items-center gap-2 px-6 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold rounded-xl shadow-sm cursor-pointer transition">
+            <i data-lucide="play" class="w-4 h-4"></i>
+            <span>Start</span>
+          </button>
+          <button id="btnTimerReset" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 text-sm font-semibold rounded-xl cursor-pointer transition">
+            <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+            <span>Reset</span>
+          </button>
+        </div>
+
+        <!-- Save Timer Session -->
+        <div class="pt-4 border-t border-slate-100 text-left space-y-3">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <select id="timerCat" class="px-3 py-2 text-sm border border-slate-200 rounded-xl bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <option value="Technical">Technical</option>
+              <option value="GK">GK</option>
+            </select>
+            <input id="timerTopic" type="text" placeholder="Topic studied in this session..." class="px-3 py-2 text-sm border border-slate-200 rounded-xl bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <button id="btnTimerSaveLog" type="button" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold rounded-xl cursor-pointer transition shadow-sm">
+            <i data-lucide="save" class="w-4 h-4"></i>
+            <span>Log This Session &amp; Set Reminders</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile App Bottom Navigation Bar -->
+  <nav class="sm:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur border-t border-slate-200 safe-bottom" aria-label="Mobile Navigation">
+    <div class="grid grid-cols-4 h-16">
+      <button type="button" data-tab="dashboard" class="mobile-tab mobile-nav-active flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold cursor-pointer">
+        <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
+        <span>Home</span>
+      </button>
+      <button type="button" data-tab="revisions" class="mobile-tab relative flex flex-col items-center justify-center gap-0.5 text-[10px] font-semibold text-slate-500 cursor-pointer">
+        <i data-lucide="bell-ring" class="w-5 h-5"></i>
+        <span>Revise</span>
+        <span id="mobileRevBadge" class="hidden absolute top-1.5 right-[26%] px-1 py-0.2 text-[9px] font-bold rounded-full bg-rose-500 text-white min-w-[16px] text-center">0</span>
+      </button>
+      <button type="button" data-tab="history" class="mobile-tab flex flex-col items-center justify-center gap-0.5 text-[10px] font-semibold text-slate-500 cursor-pointer">
+        <i data-lucide="history" class="w-5 h-5"></i>
+        <span>Log</span>
+      </button>
+      <button type="button" data-tab="timer" class="mobile-tab flex flex-col items-center justify-center gap-0.5 text-[10px] font-semibold text-slate-500 cursor-pointer">
+        <i data-lucide="timer" class="w-5 h-5"></i>
+        <span>Timer</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Edit / Quick Add Modal -->
+  <div id="editModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-xl max-w-md w-full p-5 sm:p-6 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 id="modalTitle" class="text-base font-bold text-slate-900">Edit Study Entry</h3>
+        <button id="btnCloseEditModal" type="button" class="p-1.5 rounded-lg hover:bg-slate-100 text-slate-500 cursor-pointer">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <form id="modalLogForm" class="space-y-3">
+        <input type="hidden" id="editId" value="" />
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Subject</label>
+            <select id="editCategory" class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl bg-white">
+              <option value="Technical">Technical</option>
+              <option value="GK">GK</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Date</label>
+            <input id="editDate" type="date" required class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl bg-white" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Topic</label>
+          <input id="editTopic" type="text" required placeholder="Topic name..." class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl bg-white" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Hours</label>
+            <input id="editHours" type="number" min="0" max="24" value="1" class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl bg-white" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Minutes</label>
+            <input id="editMinutes" type="number" min="0" max="59" value="0" class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl bg-white" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Confidence</label>
+          <select id="editConfidence" class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl bg-white">
+            <option value="Strong">Strong</option>
+            <option value="Medium">Medium</option>
+            <option value="Weak">Needs Revision</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Notes</label>
+          <textarea id="editNotes" rows="2" placeholder="Important points..." class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl bg-white resize-none"></textarea>
+        </div>
+        <div class="flex items-center justify-end gap-2 pt-2">
+          <button id="btnCancelEdit" type="button" class="px-4 py-2 text-xs font-semibold rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 cursor-pointer">Cancel</button>
+          <button type="submit" class="px-4 py-2 text-xs font-semibold rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white cursor-pointer">Save Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Settings, Sync & Backup Modal -->
+  <div id="settingsModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-xl max-w-md w-full max-h-[90vh] overflow-y-auto p-5 sm:p-6 space-y-5">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-bold text-slate-900">Settings, Sync &amp; Backup</h3>
+        <button id="btnCloseSettings" type="button" class="p-1.5 rounded-lg hover:bg-slate-100 text-slate-500 cursor-pointer">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="space-y-4">
+        <!-- Daily Goal -->
+        <div>
+          <label for="settingGoalHours" class="block text-xs font-semibold text-slate-700 mb-1">Daily Study Goal (Hours)</label>
+          <div class="flex items-center gap-2">
+            <input id="settingGoalHours" type="number" step="0.5" min="0.5" max="16" value="4" class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl" />
+            <button id="btnSaveGoal" type="button" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold rounded-xl cursor-pointer shrink-0">Save Goal</button>
+          </div>
+        </div>
+
+        <!-- Phone <-> Tablet Cloud Sync (Firebase) -->
+        <div class="pt-3 border-t border-slate-100 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <p class="text-xs font-bold text-slate-800 flex items-center gap-1.5">
+              <i data-lucide="cloud" class="w-4 h-4 text-indigo-600"></i>
+              <span>Auto Sync (Phone ↔ Tablet)</span>
+            </p>
+            <span id="modalSyncStatus" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">Local Only</span>
+          </div>
+          <p class="text-[11px] text-slate-500">Apna free Firebase Realtime Database URL aur ek Sync Code dono devices (phone + tablet) mein daalein — save karte hi auto sync hoga.</p>
+          <input id="syncDbUrl" type="url" placeholder="https://your-project-default-rtdb.firebaseio.com" class="w-full px-3 py-2 text-xs border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          <input id="syncRoomKey" type="text" placeholder="Sync Code (e.g., my-study-2026)" class="w-full px-3 py-2 text-xs border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          <div class="grid grid-cols-2 gap-2">
+            <button id="btnConnectSync" type="button" class="px-3 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold rounded-xl cursor-pointer transition">Connect &amp; Sync</button>
+            <button id="btnPullSync" type="button" class="px-3 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold rounded-xl cursor-pointer transition">Sync Now</button>
+          </div>
+          <button id="btnDisconnectSync" type="button" class="hidden w-full text-[11px] font-semibold text-rose-600 hover:underline cursor-pointer">Disconnect Cloud Sync</button>
+        </div>
+
+        <!-- Quick Sync Code (Zero Setup) -->
+        <div class="pt-3 border-t border-slate-100 space-y-2">
+          <p class="text-xs font-bold text-slate-800">Quick Sync Code (No Setup)</p>
+          <p class="text-[11px] text-slate-500">Bina cloud setup ke phone se tablet data bhejne ke liye code copy karein aur dusre device mein paste karein.</p>
+          <div class="grid grid-cols-2 gap-2">
+            <button id="btnCopySyncCode" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 text-xs font-semibold rounded-xl cursor-pointer transition">
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+              <span>Copy Code</span>
+            </button>
+            <button id="btnTogglePasteBox" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold rounded-xl cursor-pointer transition">
+              <i data-lucide="clipboard-paste" class="w-3.5 h-3.5"></i>
+              <span>Paste Code</span>
+            </button>
+          </div>
+          <div id="pasteSyncBox" class="hidden space-y-2 pt-1">
+            <textarea id="inputSyncCode" rows="2" placeholder="Yahan Sync Code paste karein..." class="w-full px-3 py-2 text-[11px] border border-slate-200 rounded-xl resize-none"></textarea>
+            <button id="btnApplySyncCode" type="button" class="w-full px-3 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-xl cursor-pointer">Apply Sync Data</button>
+          </div>
+        </div>
+
+        <!-- JSON Backup -->
+        <div class="pt-3 border-t border-slate-100 space-y-2">
+          <p class="text-xs font-bold text-slate-700">File Backup &amp; Restore</p>
+          <div class="grid grid-cols-2 gap-2">
+            <button id="btnExportJson" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold rounded-xl cursor-pointer transition">
+              <i data-lucide="download" class="w-3.5 h-3.5"></i>
+              <span>Export JSON</span>
+            </button>
+            <label class="inline-flex items-center justify-center gap-1.5 px-3 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold rounded-xl cursor-pointer transition">
+              <i data-lucide="upload" class="w-3.5 h-3.5"></i>
+              <span>Import JSON</span>
+              <input id="inputImportJson" type="file" accept=".json,application/json" class="hidden" />
+            </label>
+          </div>
+        </div>
+
+        <div class="pt-3 border-t border-slate-100 space-y-2">
+          <button id="btnOpenResetConfirm" type="button" class="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-semibold rounded-xl cursor-pointer transition">
+            <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+            <span>Clear All Study Data</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirmation Modal -->
+  <div id="confirmModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-xl max-w-sm w-full p-5 space-y-4">
+      <h3 id="confirmTitle" class="text-base font-bold text-slate-900">Confirm Action</h3>
+      <p id="confirmMessage" class="text-xs text-slate-600">Are you sure?</p>
+      <div class="flex items-center justify-end gap-2">
+        <button id="btnConfirmCancel" type="button" class="px-3.5 py-2 text-xs font-semibold rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 cursor-pointer">Cancel</button>
+        <button id="btnConfirmOk" type="button" class="px-3.5 py-2 text-xs font-semibold rounded-xl bg-rose-600 hover:bg-rose-700 text-white cursor-pointer">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="fixed bottom-20 sm:bottom-4 right-4 z-50 flex flex-col gap-2 max-w-xs w-full pointer-events-none"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const STORAGE_KEY = 'studytrack_pro_v1';
+      const SYNC_CFG_KEY = 'studytrack_sync_cfg_v1';
+      let state = {
+        dailyGoalMins: 240,
+        updatedAt: 0,
+        entries: [] // { id, date: 'YYYY-MM-DD', category: 'Technical'|'GK', topic, durationMins, notes, confidence, rev3Done, rev7Done, createdAt }
+      };
+      let syncCfg = { dbUrl: '', roomKey: '' };
+      let syncStatus = 'local'; // local | syncing | synced | error
+
+      let activeTab = 'dashboard';
+      let revFilter = 'due';
+      let weeklyChart = null;
+      let splitChart = null;
+      let pendingConfirmCallback = null;
+
+      // Timer state
+      let timerMode = 'stopwatch'; // stopwatch | pomodoro
+      let timerSeconds = 0;
+      let countdownBaseSeconds = 25 * 60;
+      let timerInterval = null;
+      let timerRunning = false;
+
+      // --- Date Helpers ---
+      function getTodayStr() {
+        const d = new Date();
+        return formatDateStr(d);
+      }
+
+      function formatDateStr(d) {
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, '0');
+        const day = String(d.getDate()).padStart(2, '0');
+        return `${y}-${m}-${day}`;
+      }
+
+      function addDays(dateStr, days) {
+        const parts = dateStr.split('-').map(Number);
+        const d = new Date(parts[0], parts[1] - 1, parts[2]);
+        d.setDate(d.getDate() + days);
+        return formatDateStr(d);
+      }
+
+      function formatReadableDate(dateStr) {
+        const parts = dateStr.split('-').map(Number);
+        const d = new Date(parts[0], parts[1] - 1, parts[2]);
+        return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
+      }
+
+      function formatMins(mins) {
+        const m = Math.max(0, Math.round(Number(mins) || 0));
+        const h = Math.floor(m / 60);
+        const rem = m % 60;
+        if (h === 0) return `${rem}m`;
+        if (rem === 0) return `${h}h 0m`;
+        return `${h}h ${rem}m`;
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function genId() {
+        return 'st_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 7);
+      }
+
+      // --- Storage & Sync ---
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (parsed && Array.isArray(parsed.entries)) {
+              state.entries = parsed.entries;
+              state.dailyGoalMins = Number(parsed.dailyGoalMins) || 240;
+              state.updatedAt = Number(parsed.updatedAt) || 0;
+            }
+          }
+          const cfgRaw = localStorage.getItem(SYNC_CFG_KEY);
+          if (cfgRaw) {
+            const parsedCfg = JSON.parse(cfgRaw);
+            if (parsedCfg && parsedCfg.dbUrl && parsedCfg.roomKey) {
+              syncCfg.dbUrl = String(parsedCfg.dbUrl);
+              syncCfg.roomKey = String(parsedCfg.roomKey);
+            }
+          }
+        } catch (e) {
+          // Ignore storage restrictions
+        }
+      }
+
+      function saveSyncCfg() {
+        try {
+          localStorage.setItem(SYNC_CFG_KEY, JSON.stringify(syncCfg));
+        } catch (e) {
+          // Ignore storage restrictions
+        }
+      }
+
+      function getCleanSyncEndpoint() {
+        if (!syncCfg.dbUrl || !syncCfg.roomKey) return null;
+        const base = syncCfg.dbUrl.trim().replace(/\/+$/, '');
+        if (!/^https:\/\//i.test(base)) return null;
+        const room = syncCfg.roomKey.trim().replace(/[^a-zA-Z0-9_-]/g, '_');
+        if (!room) return null;
+        return `${base}/studytrack/${encodeURIComponent(room)}.json`;
+      }
+
+      function updateSyncUI() {
+        const dot = document.getElementById('syncDot');
+        const label = document.getElementById('syncPillLabel');
+        const modalStatus = document.getElementById('modalSyncStatus');
+        const discBtn = document.getElementById('btnDisconnectSync');
+        const connected = Boolean(getCleanSyncEndpoint());
+
+        if (discBtn) discBtn.classList.toggle('hidden', !connected);
+        if (!connected) {
+          syncStatus = 'local';
+        }
+        const map = {
+          local: { dot: 'bg-slate-400', text: 'Local', badge: 'bg-slate-100 text-slate-600', full: 'Local Only' },
+          syncing: { dot: 'bg-amber-500 animate-pulse', text: 'Syncing...', badge: 'bg-amber-100 text-amber-800', full: 'Syncing...' },
+          synced: { dot: 'bg-emerald-500', text: 'Synced', badge: 'bg-emerald-100 text-emerald-700', full: 'Cloud Synced' },
+          error: { dot: 'bg-rose-500', text: 'Offline', badge: 'bg-rose-100 text-rose-700', full: 'Sync Failed' }
+        };
+        const st = map[syncStatus] || map.local;
+        if (dot) dot.className = `w-2 h-2 rounded-full ${st.dot}`;
+        if (label) label.textContent = st.text;
+        if (modalStatus) {
+          modalStatus.textContent = st.full;
+          modalStatus.className = `text-[10px] font-bold px-2 py-0.5 rounded-full ${st.badge}`;
+        }
+      }
+
+      async function pushToCloud() {
+        const endpoint = getCleanSyncEndpoint();
+        if (!endpoint) return;
+        syncStatus = 'syncing';
+        updateSyncUI();
+        try {
+          const res = await fetch(endpoint, {
+            method: 'PUT',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(state)
+          });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          syncStatus = 'synced';
+        } catch (err) {
+          syncStatus = 'error';
+        }
+        updateSyncUI();
+      }
+
+      async function pullFromCloud(silent = false) {
+        const endpoint = getCleanSyncEndpoint();
+        if (!endpoint) {
+          if (!silent) showToast('Pehle Firebase URL aur Sync Code enter karein.', 'info');
+          return;
+        }
+        syncStatus = 'syncing';
+        updateSyncUI();
+        try {
+          const res = await fetch(endpoint);
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const remote = await res.json();
+          if (remote && Array.isArray(remote.entries)) {
+            const remoteTime = Number(remote.updatedAt) || 0;
+            if (remoteTime >= (state.updatedAt || 0) || state.entries.length === 0) {
+              state.entries = remote.entries;
+              state.dailyGoalMins = Number(remote.dailyGoalMins) || state.dailyGoalMins;
+              state.updatedAt = remoteTime;
+              saveState(true);
+              render();
+              if (!silent) showToast('Latest data Phone/Tablet cloud se sync ho gaya!');
+            } else {
+              await pushToCloud();
+              if (!silent) showToast('Local latest data cloud par upload kar diya!');
+            }
+          } else {
+            await pushToCloud();
+            if (!silent) showToast('Cloud room initialize ho gaya!');
+          }
+          syncStatus = 'synced';
+        } catch (err) {
+          syncStatus = 'error';
+          if (!silent) showToast('Sync connect nahi ho paya. Firebase URL & public rules check karein.', 'error');
+        }
+        updateSyncUI();
+      }
+
+      function saveState(skipCloud = false) {
+        if (!skipCloud) state.updatedAt = Date.now();
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {
+          // Ignore storage restrictions
+        }
+        if (!skipCloud && getCleanSyncEndpoint()) {
+          pushToCloud();
+        }
+      }
+
+      function fallbackCopyText(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        let ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        ta.remove();
+        return ok;
+      }
+
+      function generateSyncCode() {
+        const json = JSON.stringify({ dailyGoalMins: state.dailyGoalMins, updatedAt: state.updatedAt || Date.now(), entries: state.entries });
+        const bytes = new TextEncoder().encode(json);
+        let binary = '';
+        for (let i = 0; i < bytes.length; i++) binary += String.fromCharCode(bytes[i]);
+        return 'ST1:' + btoa(binary);
+      }
+
+      function decodeSyncCode(code) {
+        const cleaned = String(code || '').trim();
+        const b64 = cleaned.startsWith('ST1:') ? cleaned.slice(4) : cleaned;
+        const binary = atob(b64);
+        const bytes = new Uint8Array(binary.length);
+        for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+        const json = new TextDecoder().decode(bytes);
+        return JSON.parse(json);
+      }
+
+      // --- Toast & Confirm ---
+      function showToast(msg, type = 'success') {
+        const container = document.getElementById('toastContainer');
+        const el = document.createElement('div');
+        const colors = type === 'error'
+          ? 'bg-rose-600 text-white'
+          : type === 'info'
+          ? 'bg-slate-800 text-white'
+          : 'bg-emerald-600 text-white';
+        el.className = `toast-enter pointer-events-auto px-4 py-3 rounded-xl shadow-lg text-xs font-semibold flex items-center gap-2 ${colors}`;
+        el.textContent = msg;
+        container.appendChild(el);
+        setTimeout(() => {
+          el.style.opacity = '0';
+          el.style.transition = 'opacity 0.2s ease';
+          setTimeout(() => el.remove(), 220);
+        }, 3200);
+      }
+
+      function openConfirm(title, message, okLabel, onConfirm) {
+        document.getElementById('confirmTitle').textContent = title;
+        document.getElementById('confirmMessage').textContent = message;
+        document.getElementById('btnConfirmOk').textContent = okLabel || 'Confirm';
+        pendingConfirmCallback = onConfirm;
+        document.getElementById('confirmModal').classList.remove('hidden');
+      }
+
+      // --- Revision Computation ---
+      function getAllRevisions() {
+        const today = getTodayStr();
+        const items = [];
+        state.entries.forEach((entry) => {
+          const day3Date = addDays(entry.date, 3);
+          const day7Date = addDays(entry.date, 7);
+
+          items.push({
+            key: `${entry.id}_3`,
+            entryId: entry.id,
+            dayNum: 3,
+            dueDate: day3Date,
+            done: Boolean(entry.rev3Done),
+            entry,
+            status: entry.rev3Done ? 'completed' : (day3Date < today ? 'overdue' : (day3Date === today ? 'today' : 'upcoming'))
+          });
+
+          items.push({
+            key: `${entry.id}_7`,
+            entryId: entry.id,
+            dayNum: 7,
+            dueDate: day7Date,
+            done: Boolean(entry.rev7Done),
+            entry,
+            status: entry.rev7Done ? 'completed' : (day7Date < today ? 'overdue' : (day7Date === today ? 'today' : 'upcoming'))
+          });
+        });
+
+        items.sort((a, b) => a.dueDate.localeCompare(b.dueDate) || a.dayNum - b.dayNum);
+        return items;
+      }
+
+      // --- Google Calendar & .ICS Builders ---
+      function buildGCalUrl(rev) {
+        const startCompact = rev.dueDate.replace(/-/g, '');
+        const nextDate = addDays(rev.dueDate, 1).replace(/-/g, '');
+        const title = encodeURIComponent(`[Day-${rev.dayNum} Revision] ${rev.entry.category}: ${rev.entry.topic}`);
+        const details = encodeURIComponent(
+          `Revision Reminder (Day ${rev.dayNum})\nOriginal Study Date: ${rev.entry.date}\nTime Studied: ${formatMins(rev.entry.durationMins)}${rev.entry.notes ? `\nNotes: ${rev.entry.notes}` : ''}`
+        );
+        return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${startCompact}/${nextDate}&details=${details}`;
+      }
+
+      function downloadIcsFile(revisionsList, filename) {
+        if (!revisionsList.length) {
+          showToast('Export karne ke liye koi pending revision nahi hai.', 'info');
+          return;
+        }
+        const lines = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//StudyTrack Pro//Revision Reminders//EN',
+          'CALSCALE:GREGORIAN',
+          'METHOD:PUBLISH'
+        ];
+        const stamp = new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+        revisionsList.forEach((rev) => {
+          const dtStart = rev.dueDate.replace(/-/g, '');
+          const dtEnd = addDays(rev.dueDate, 1).replace(/-/g, '');
+          const summary = `[Day-${rev.dayNum} Revision] ${rev.entry.category}: ${rev.entry.topic}`.replace(/[,;\n]/g, ' ');
+          const desc = `Original study date: ${rev.entry.date}. Duration: ${formatMins(rev.entry.durationMins)}. ${rev.entry.notes || ''}`.replace(/[\n\r]/g, ' ').replace(/[,;]/g, ' ');
+          lines.push('BEGIN:VEVENT');
+          lines.push(`UID:${rev.key}@studytrackpro`);
+          lines.push(`DTSTAMP:${stamp}`);
+          lines.push(`DTSTART;VALUE=DATE:${dtStart}`);
+          lines.push(`DTEND;VALUE=DATE:${dtEnd}`);
+          lines.push(`SUMMARY:${summary}`);
+          lines.push(`DESCRIPTION:${desc}`);
+          lines.push('BEGIN:VALARM');
+          lines.push('TRIGGER:PT9H');
+          lines.push('ACTION:DISPLAY');
+          lines.push(`DESCRIPTION:${summary}`);
+          lines.push('END:VALARM');
+          lines.push('END:VEVENT');
+        });
+        lines.push('END:VCALENDAR');
+
+        const blob = new Blob([lines.join('\r\n')], { type: 'text/calendar;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename || 'studytrack_revisions.ics';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast('Calendar (.ics) file downloaded!');
+      }
+
+      // --- Streak Calculation ---
+      function calculateStreak() {
+        const studiedDates = new Set(state.entries.filter(e => e.durationMins > 0).map(e => e.date));
+        if (studiedDates.size === 0) return 0;
+        const today = getTodayStr();
+        let cursor = studiedDates.has(today) ? today : addDays(today, -1);
+        let streak = 0;
+        while (studiedDates.has(cursor)) {
+          streak += 1;
+          cursor = addDays(cursor, -1);
+        }
+        return streak;
+      }
+
+      // --- Render All ---
+      function render() {
+        renderKPIs();
+        renderBanners();
+        renderCharts();
+        renderMiniRevisionQueue();
+        renderRevisionsTab();
+        renderHistoryTab();
+        updateAutoRevPreview();
+        if (window.lucide && typeof window.lucide.createIcons === 'function') {
+          window.lucide.createIcons();
+        }
+      }
+
+      function renderKPIs() {
+        const today = getTodayStr();
+        let todayMins = 0;
+        let techMins = 0;
+        let gkMins = 0;
+
+        state.entries.forEach((e) => {
+          const d = Number(e.durationMins) || 0;
+          if (e.date === today) todayMins += d;
+          if (e.category === 'Technical') techMins += d;
+          else gkMins += d;
+        });
+
+        const totalMins = techMins + gkMins;
+        const goalMins = Math.max(30, Number(state.dailyGoalMins) || 240);
+        const pct = Math.min(100, Math.round((todayMins / goalMins) * 100));
+
+        document.getElementById('kpiTodayTime').textContent = formatMins(todayMins);
+        document.getElementById('kpiGoalLabel').textContent = formatMins(goalMins);
+        document.getElementById('kpiGoalPct').textContent = `${pct}%`;
+        document.getElementById('kpiGoalBar').style.width = `${pct}%`;
+        document.getElementById('kpiGoalBar').className = `h-full rounded-full transition-all duration-500 ${pct >= 100 ? 'bg-emerald-500' : 'bg-indigo-600'}`;
+
+        document.getElementById('kpiTotalTime').textContent = formatMins(totalMins);
+        document.getElementById('kpiSplitTime').textContent = `Tech: ${formatMins(techMins)} • GK: ${formatMins(gkMins)}`;
+        document.getElementById('legendTech').textContent = formatMins(techMins);
+        document.getElementById('legendGk').textContent = formatMins(gkMins);
+
+        const allRevs = getAllRevisions();
+        const dueCount = allRevs.filter(r => r.status === 'today' || r.status === 'overdue').length;
+        const overdueCount = allRevs.filter(r => r.status === 'overdue').length;
+
+        document.getElementById('kpiDueRevs').textContent = String(dueCount);
+        document.getElementById('kpiDueSub').textContent = overdueCount > 0 ? `${overdueCount} overdue • check now` : (dueCount > 0 ? 'Aaj revise karein' : 'All caught up!');
+
+        const navBadge = document.getElementById('navRevBadge');
+        const mobileBadge = document.getElementById('mobileRevBadge');
+        if (dueCount > 0) {
+          navBadge.textContent = String(dueCount);
+          navBadge.classList.remove('hidden');
+          if (mobileBadge) {
+            mobileBadge.textContent = String(dueCount);
+            mobileBadge.classList.remove('hidden');
+          }
+        } else {
+          navBadge.classList.add('hidden');
+          if (mobileBadge) mobileBadge.classList.add('hidden');
+        }
+
+        const streak = calculateStreak();
+        document.getElementById('kpiStreak').textContent = `${streak} Day${streak === 1 ? '' : 's'}`;
+        document.getElementById('kpiTopicsCount').textContent = `${state.entries.length} topic${state.entries.length === 1 ? '' : 's'} logged`;
+      }
+
+      function renderBanners() {
+        const sampleBanner = document.getElementById('sampleDataBanner');
+        if (state.entries.length === 0) {
+          sampleBanner.classList.remove('hidden');
+        } else {
+          sampleBanner.classList.add('hidden');
+        }
+
+        const allRevs = getAllRevisions();
+        const dueRevs = allRevs.filter(r => r.status === 'today' || r.status === 'overdue');
+        const banner = document.getElementById('revisionBanner');
+        if (dueRevs.length > 0 && activeTab !== 'revisions') {
+          banner.classList.remove('hidden');
+          const overdue = dueRevs.filter(r => r.status === 'overdue').length;
+          const todayCnt = dueRevs.length - overdue;
+          document.getElementById('bannerTitle').textContent = `${dueRevs.length} Revision${dueRevs.length > 1 ? 's' : ''} Pending!`;
+          document.getElementById('bannerSub').textContent = `${todayCnt} aaj due hai${overdue > 0 ? ` aur ${overdue} overdue hai` : ''} (Day-3 / Day-7 reminder).`;
+        } else {
+          banner.classList.add('hidden');
+        }
+      }
+
+      function renderCharts() {
+        if (typeof Chart === 'undefined') return;
+
+        // Last 7 days data
+        const today = getTodayStr();
+        const labels = [];
+        const techSeries = [];
+        const gkSeries = [];
+        let weekTotal = 0;
+
+        for (let i = 6; i >= 0; i--) {
+          const dStr = addDays(today, -i);
+          labels.push(i === 0 ? 'Today' : formatReadableDate(dStr));
+          let t = 0;
+          let g = 0;
+          state.entries.forEach((e) => {
+            if (e.date === dStr) {
+              const m = Number(e.durationMins) || 0;
+              if (e.category === 'Technical') t += m;
+              else g += m;
+            }
+          });
+          techSeries.push(t);
+          gkSeries.push(g);
+          weekTotal += (t + g);
+        }
+
+        document.getElementById('weeklyTotalBadge').textContent = `${formatMins(weekTotal)} this week`;
+
+        const wCanvas = document.getElementById('weeklyChart');
+        if (weeklyChart) {
+          weeklyChart.data.labels = labels;
+          weeklyChart.data.datasets[0].data = techSeries;
+          weeklyChart.data.datasets[1].data = gkSeries;
+          weeklyChart.update();
+        } else if (wCanvas) {
+          weeklyChart = new Chart(wCanvas, {
+            type: 'bar',
+            data: {
+              labels,
+              datasets: [
+                {
+                  label: 'Technical (min)',
+                  data: techSeries,
+                  backgroundColor: '#4f46e5',
+                  borderRadius: 6,
+                  maxBarThickness: 36
+                },
+                {
+                  label: 'GK (min)',
+                  data: gkSeries,
+                  backgroundColor: '#14b8a6',
+                  borderRadius: 6,
+                  maxBarThickness: 36
+                }
+              ]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              plugins: {
+                legend: { position: 'top', labels: { boxWidth: 10, font: { family: 'Inter', size: 11 } } },
+                tooltip: {
+                  callbacks: {
+                    label: (ctx) => `${ctx.dataset.label.split(' ')[0]}: ${formatMins(ctx.raw)}`
+                  }
+                }
+              },
+              scales: {
+                x: { stacked: true, grid: { display: false }, ticks: { font: { family: 'Inter', size: 11 } } },
+                y: {
+                  stacked: true,
+                  beginAtZero: true,
+                  suggestedMax: 120,
+                  grid: { color: '#f1f5f9' },
+                  ticks: {
+                    font: { family: 'Inter', size: 11 },
+                    callback: (v) => v >= 60 ? `${(v / 60).toFixed(v % 60 === 0 ? 0 : 1)}h` : `${v}m`
+                  }
+                }
+              }
+            }
+          });
+        }
+
+        // Split Doughnut
+        let techTotal = 0;
+        let gkTotal = 0;
+        state.entries.forEach((e) => {
+          const m = Number(e.durationMins) || 0;
+          if (e.category === 'Technical') techTotal += m;
+          else gkTotal += m;
+        });
+
+        const hasData = (techTotal + gkTotal) > 0;
+        const sCanvas = document.getElementById('splitChart');
+        if (splitChart) {
+          splitChart.data.datasets[0].data = hasData ? [techTotal, gkTotal] : [1, 1];
+          splitChart.data.datasets[0].backgroundColor = hasData ? ['#4f46e5', '#14b8a6'] : ['#e2e8f0', '#cbd5e1'];
+          splitChart.update();
+        } else if (sCanvas) {
+          splitChart = new Chart(sCanvas, {
+            type: 'doughnut',
+            data: {
+              labels: ['Technical', 'GK'],
+              datasets: [{
+                data: hasData ? [techTotal, gkTotal] : [1, 1],
+                backgroundColor: hasData ? ['#4f46e5', '#14b8a6'] : ['#e2e8f0', '#cbd5e1'],
+                borderWidth: 0,
+                hoverOffset: 6
+              }]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              cutout: '68%',
+              plugins: {
+                legend: { display: false },
+                tooltip: {
+                  enabled: hasData,
+                  callbacks: {
+                    label: (ctx) => `${ctx.label}: ${formatMins(ctx.raw)}`
+                  }
+                }
+              }
+            }
+          });
+        }
+      }
+
+      function renderMiniRevisionQueue() {
+        const container = document.getElementById('miniRevList');
+        const allRevs = getAllRevisions().filter(r => !r.done);
+        const top = allRevs.slice(0, 4);
+
+        if (top.length === 0) {
+          container.innerHTML = `
+            <div class="h-full flex flex-col items-center justify-center text-center py-6 px-3 rounded-xl bg-slate-50 border border-dashed border-slate-200">
+              <i data-lucide="check-check" class="w-8 h-8 text-emerald-500 mb-2"></i>
+              <p class="text-xs font-semibold text-slate-700">No Pending Revisions</p>
+              <p class="text-[11px] text-slate-500 mt-0.5">Naya topic add karte hi Day-3 &amp; Day-7 reminder yahan dikhega.</p>
+            </div>`;
+          return;
+        }
+
+        container.innerHTML = top.map((rev) => {
+          const badgeClass = rev.status === 'overdue'
+            ? 'bg-rose-100 text-rose-700'
+            : rev.status === 'today'
+            ? 'bg-amber-100 text-amber-800'
+            : 'bg-slate-100 text-slate-600';
+          const statusLabel = rev.status === 'overdue'
+            ? 'Overdue'
+            : rev.status === 'today'
+            ? 'Due Today'
+            : formatReadableDate(rev.dueDate);
+
+          return `
+            <div class="p-3 rounded-xl border border-slate-200/80 hover:border-indigo-200 bg-slate-50/50 flex items-center justify-between gap-2.5">
+              <div class="min-w-0">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="px-1.5 py-0.5 text-[10px] font-bold rounded ${rev.entry.category === 'Technical' ? 'bg-indigo-100 text-indigo-700' : 'bg-teal-100 text-teal-700'}">${escapeHtml(rev.entry.category)}</span>
+                  <span class="px-1.5 py-0.5 text-[10px] font-bold rounded bg-violet-100 text-violet-700">Day-${rev.dayNum}</span>
+                  <span class="px-1.5 py-0.5 text-[10px] font-semibold rounded ${badgeClass}">${statusLabel}</span>
+                </div>
+                <p class="text-xs font-bold text-slate-800 truncate mt-1">${escapeHtml(rev.entry.topic)}</p>
+              </div>
+              <button type="button" data-toggle-rev="${escapeHtml(rev.entry.id)}:${rev.dayNum}" class="shrink-0 p-2 rounded-lg bg-white border border-slate-200 hover:bg-emerald-50 hover:text-emerald-600 hover:border-emerald-300 text-slate-500 cursor-pointer transition" title="Mark Done">
+                <i data-lucide="check" class="w-4 h-4"></i>
+              </button>
+            </div>
+          `;
+        }).join('');
+      }
+
+      function renderRevisionsTab() {
+        const container = document.getElementById('revisionListContainer');
+        const allRevs = getAllRevisions();
+
+        let filtered = allRevs;
+        if (revFilter === 'due') {
+          filtered = allRevs.filter(r => r.status === 'today' || r.status === 'overdue');
+        } else if (revFilter === 'upcoming') {
+          filtered = allRevs.filter(r => r.status === 'upcoming');
+        } else if (revFilter === 'completed') {
+          filtered = allRevs.filter(r => r.status === 'completed');
+        }
+
+        if (filtered.length === 0) {
+          const msg = revFilter === 'due'
+            ? 'Aaj koi Day-3 ya Day-7 revision pending nahi hai. Badhiya!'
+            : 'Is filter mein koi revision item nahi hai.';
+          container.innerHTML = `
+            <div class="glass-card p-10 text-center">
+              <i data-lucide="calendar-check-2" class="w-10 h-10 text-emerald-500 mx-auto mb-2"></i>
+              <p class="text-sm font-bold text-slate-800">${msg}</p>
+            </div>`;
+          return;
+        }
+
+        container.innerHTML = filtered.map((rev) => {
+          const statusStyles = {
+            overdue: 'border-rose-200 bg-rose-50/40',
+            today: 'border-amber-200 bg-amber-50/40',
+            upcoming: 'border-slate-200 bg-white',
+            completed: 'border-emerald-200 bg-emerald-50/30 opacity-80'
+          };
+          const pillStyles = {
+            overdue: 'bg-rose-100 text-rose-700',
+            today: 'bg-amber-100 text-amber-800',
+            upcoming: 'bg-blue-50 text-blue-700',
+            completed: 'bg-emerald-100 text-emerald-700'
+          };
+          const pillText = {
+            overdue: `Overdue (${formatReadableDate(rev.dueDate)})`,
+            today: `Due Today (${formatReadableDate(rev.dueDate)})`,
+            upcoming: `Scheduled: ${formatReadableDate(rev.dueDate)}`,
+            completed: `Completed ✓`
+          };
+
+          return `
+            <div class="glass-card p-4 ${statusStyles[rev.status]} flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="space-y-1 min-w-0">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="px-2 py-0.5 text-[11px] font-bold rounded-full ${rev.entry.category === 'Technical' ? 'bg-indigo-100 text-indigo-700' : 'bg-teal-100 text-teal-700'}">${escapeHtml(rev.entry.category)}</span>
+                  <span class="px-2 py-0.5 text-[11px] font-bold rounded-full bg-violet-100 text-violet-700">Day-${rev.dayNum} Revision</span>
+                  <span class="px-2 py-0.5 text-[11px] font-semibold rounded-full ${pillStyles[rev.status]}">${pillText[rev.status]}</span>
+                </div>
+                <h3 class="text-sm sm:text-base font-bold text-slate-900 ${rev.done ? 'line-through text-slate-500' : ''}">${escapeHtml(rev.entry.topic)}</h3>
+                <p class="text-xs text-slate-500">Studied on ${formatReadableDate(rev.entry.date)} • ${formatMins(rev.entry.durationMins)}${rev.entry.notes ? ` • ${escapeHtml(rev.entry.notes)}` : ''}</p>
+              </div>
+              <div class="flex items-center gap-2 shrink-0 flex-wrap">
+                <a href="${buildGCalUrl(rev)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-semibold transition">
+                  <i data-lucide="calendar" class="w-3.5 h-3.5 text-indigo-600"></i>
+                  <span>Google Cal</span>
+                </a>
+                <button type="button" data-toggle-rev="${escapeHtml(rev.entry.id)}:${rev.dayNum}" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-semibold transition cursor-pointer ${rev.done ? 'bg-slate-200 hover:bg-slate-300 text-slate-700' : 'bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm'}">
+                  <i data-lucide="${rev.done ? 'undo-2' : 'check'}" class="w-3.5 h-3.5"></i>
+                  <span>${rev.done ? 'Undo' : 'Mark Done'}</span>
+                </button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      function renderHistoryTab() {
+        const search = (document.getElementById('historySearch').value || '').toLowerCase().trim();
+        const catFilter = document.getElementById('historyCatFilter').value;
+
+        const filtered = [...state.entries]
+          .sort((a, b) => b.date.localeCompare(a.date) || (b.createdAt || 0) - (a.createdAt || 0))
+          .filter((e) => {
+            if (catFilter !== 'ALL' && e.category !== catFilter) return false;
+            if (search) {
+              const hay = `${e.topic} ${e.notes || ''} ${e.category}`.toLowerCase();
+              if (!hay.includes(search)) return false;
+            }
+            return true;
+          });
+
+        const totalFilteredMins = filtered.reduce((acc, e) => acc + (Number(e.durationMins) || 0), 0);
+        document.getElementById('historySummaryText').textContent = `${filtered.length} entr${filtered.length === 1 ? 'y' : 'ies'} • ${formatMins(totalFilteredMins)} total`;
+
+        const tbody = document.getElementById('historyTableBody');
+        const emptyEl = document.getElementById('historyEmptyState');
+
+        if (filtered.length === 0) {
+          tbody.innerHTML = '';
+          emptyEl.classList.remove('hidden');
+          return;
+        }
+        emptyEl.classList.add('hidden');
+
+        tbody.innerHTML = filtered.map((e) => {
+          const day3 = addDays(e.date, 3);
+          const day7 = addDays(e.date, 7);
+          const confColor = e.confidence === 'Strong' ? 'text-emerald-600' : (e.confidence === 'Weak' ? 'text-rose-600' : 'text-amber-600');
+          return `
+            <tr class="hover:bg-slate-50/80 transition">
+              <td class="py-3 px-2 whitespace-nowrap text-xs font-medium text-slate-600">${formatReadableDate(e.date)}</td>
+              <td class="py-3 px-2 whitespace-nowrap">
+                <span class="px-2 py-0.5 text-[11px] font-bold rounded-full ${e.category === 'Technical' ? 'bg-indigo-100 text-indigo-700' : 'bg-teal-100 text-teal-700'}">${escapeHtml(e.category)}</span>
+              </td>
+              <td class="py-3 px-2 max-w-[260px]">
+                <p class="text-xs sm:text-sm font-semibold text-slate-900">${escapeHtml(e.topic)}</p>
+                <p class="text-[11px] text-slate-500 truncate">${e.notes ? escapeHtml(e.notes) + ' • ' : ''}<span class="${confColor} font-semibold">${escapeHtml(e.confidence || 'Medium')}</span></p>
+              </td>
+              <td class="py-3 px-2 whitespace-nowrap text-xs font-bold text-slate-800">${formatMins(e.durationMins)}</td>
+              <td class="py-3 px-2 whitespace-nowrap">
+                <button type="button" data-toggle-rev="${escapeHtml(e.id)}:3" class="px-2 py-1 text-[11px] font-semibold rounded-lg cursor-pointer transition ${e.rev3Done ? 'bg-emerald-100 text-emerald-700' : 'bg-slate-100 text-slate-600 hover:bg-indigo-50 hover:text-indigo-700'}">
+                  ${e.rev3Done ? 'Done ✓' : formatReadableDate(day3)}
+                </button>
+              </td>
+              <td class="py-3 px-2 whitespace-nowrap">
+                <button type="button" data-toggle-rev="${escapeHtml(e.id)}:7" class="px-2 py-1 text-[11px] font-semibold rounded-lg cursor-pointer transition ${e.rev7Done ? 'bg-emerald-100 text-emerald-700' : 'bg-slate-100 text-slate-600 hover:bg-indigo-50 hover:text-indigo-700'}">
+                  ${e.rev7Done ? 'Done ✓' : formatReadableDate(day7)}
+                </button>
+              </td>
+              <td class="py-3 px-2 whitespace-nowrap text-right">
+                <div class="inline-flex items-center gap-1">
+                  <button type="button" data-edit-id="${escapeHtml(e.id)}" class="p-1.5 rounded-lg hover:bg-indigo-50 text-slate-500 hover:text-indigo-600 cursor-pointer" title="Edit">
+                    <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                  </button>
+                  <button type="button" data-delete-id="${escapeHtml(e.id)}" class="p-1.5 rounded-lg hover:bg-rose-50 text-slate-500 hover:text-rose-600 cursor-pointer" title="Delete">
+                    <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                  </button>
+                </div>
+              </td>
+            </tr>
+          `;
+        }).join('');
+      }
+
+      function updateAutoRevPreview() {
+        const dStr = document.getElementById('formDate').value || getTodayStr();
+        const r3 = formatReadableDate(addDays(dStr, 3));
+        const r7 = formatReadableDate(addDays(dStr, 7));
+        document.getElementById('autoRevPreview').innerHTML = `
+          <i data-lucide="calendar-clock" class="w-3.5 h-3.5 text-indigo-500 shrink-0"></i>
+          <span>Auto reminders: <strong>Day-3 (${r3})</strong> &amp; <strong>Day-7 (${r7})</strong></span>
+        `;
+      }
+
+      // --- Tab Switching ---
+      function switchTab(tabName) {
+        activeTab = tabName;
+        ['dashboard', 'revisions', 'history', 'timer'].forEach((t) => {
+          document.getElementById(`tab-${t}`).classList.toggle('hidden', t !== tabName);
+        });
+        document.querySelectorAll('.nav-tab').forEach((btn) => {
+          const isActive = btn.dataset.tab === tabName;
+          btn.classList.toggle('tab-active', isActive);
+          btn.classList.toggle('text-slate-600', !isActive);
+          btn.classList.toggle('hover:bg-slate-100', !isActive);
+        });
+        document.querySelectorAll('.mobile-tab').forEach((btn) => {
+          const isActive = btn.dataset.tab === tabName;
+          btn.classList.toggle('mobile-nav-active', isActive);
+          btn.classList.toggle('text-slate-500', !isActive);
+          btn.classList.toggle('font-bold', isActive);
+          btn.classList.toggle('font-semibold', !isActive);
+        });
+        render();
+      }
+
+      // --- CRUD Operations ---
+      function addEntry({ date, category, topic, durationMins, notes, confidence }) {
+        const entry = {
+          id: genId(),
+          date: date || getTodayStr(),
+          category: category === 'GK' ? 'GK' : 'Technical',
+          topic: topic.trim(),
+          durationMins: Math.max(1, Math.round(durationMins)),
+          notes: (notes || '').trim(),
+          confidence: confidence || 'Medium',
+          rev3Done: false,
+          rev7Done: false,
+          createdAt: Date.now()
+        };
+        state.entries.push(entry);
+        saveState();
+        render();
+        showToast(`Saved! Day-3 (${formatReadableDate(addDays(entry.date, 3))}) & Day-7 (${formatReadableDate(addDays(entry.date, 7))}) reminders set.`);
+      }
+
+      function toggleRevision(entryId, dayNum) {
+        const entry = state.entries.find(e => e.id === entryId);
+        if (!entry) return;
+        if (dayNum === 3) entry.rev3Done = !entry.rev3Done;
+        else entry.rev7Done = !entry.rev7Done;
+        saveState();
+        render();
+        showToast(`Day-${dayNum} revision marked ${(dayNum === 3 ? entry.rev3Done : entry.rev7Done) ? 'done!' : 'pending.'}`, 'info');
+      }
+
+      function openEditModal(entryId) {
+        const entry = state.entries.find(e => e.id === entryId);
+        if (!entry) return;
+        document.getElementById('modalTitle').textContent = 'Edit Study Entry';
+        document.getElementById('editId').value = entry.id;
+        document.getElementById('editCategory').value = entry.category;
+        document.getElementById('editDate').value = entry.date;
+        document.getElementById('editTopic').value = entry.topic;
+        document.getElementById('editHours').value = Math.floor(entry.durationMins / 60);
+        document.getElementById('editMinutes').value = entry.durationMins % 60;
+        document.getElementById('editConfidence').value = entry.confidence || 'Medium';
+        document.getElementById('editNotes').value = entry.notes || '';
+        document.getElementById('editModal').classList.remove('hidden');
+      }
+
+      function openNewModal() {
+        document.getElementById('modalTitle').textContent = 'Add Daily Study Entry';
+        document.getElementById('editId').value = '';
+        document.getElementById('editCategory').value = 'Technical';
+        document.getElementById('editDate').value = getTodayStr();
+        document.getElementById('editTopic').value = '';
+        document.getElementById('editHours').value = 1;
+        document.getElementById('editMinutes').value = 0;
+        document.getElementById('editConfidence').value = 'Medium';
+        document.getElementById('editNotes').value = '';
+        document.getElementById('editModal').classList.remove('hidden');
+      }
+
+      // --- Timer Logic ---
+      function formatTimerDisplay(totalSec) {
+        const s = Math.max(0, Math.floor(totalSec));
+        const h = Math.floor(s / 3600);
+        const m = Math.floor((s % 3600) / 60);
+        const sec = s % 60;
+        return [h, m, sec].map(v => String(v).padStart(2, '0')).join(':');
+      }
+
+      function updateTimerUI() {
+        document.getElementById('timerDisplay').textContent = formatTimerDisplay(timerSeconds);
+        const btn = document.getElementById('btnTimerStartPause');
+        btn.innerHTML = timerRunning
+          ? '<i data-lucide="pause" class="w-4 h-4"></i><span>Pause</span>'
+          : '<i data-lucide="play" class="w-4 h-4"></i><span>Start</span>';
+        document.getElementById('timerStatusLabel').textContent = timerRunning
+          ? (timerMode === 'stopwatch' ? 'Tracking your study session...' : 'Focus countdown active...')
+          : (timerSeconds > 0 && timerMode === 'stopwatch' ? 'Paused' : 'Ready to start');
+        if (window.lucide && typeof window.lucide.createIcons === 'function') {
+          window.lucide.createIcons();
+        }
+      }
+
+      function stopTimer() {
+        if (timerInterval) {
+          clearInterval(timerInterval);
+          timerInterval = null;
+        }
+        timerRunning = false;
+      }
+
+      function startPauseTimer() {
+        if (timerRunning) {
+          stopTimer();
+          updateTimerUI();
+          return;
+        }
+        if (timerMode === 'pomodoro' && timerSeconds <= 0) {
+          timerSeconds = countdownBaseSeconds;
+        }
+        timerRunning = true;
+        timerInterval = setInterval(() => {
+          if (timerMode === 'stopwatch') {
+            timerSeconds += 1;
+          } else {
+            timerSeconds -= 1;
+            if (timerSeconds <= 0) {
+              timerSeconds = 0;
+              stopTimer();
+              showToast('Focus session complete! Neeche Save button se log karein.', 'success');
+            }
+          }
+          updateTimerUI();
+        }, 1000);
+        updateTimerUI();
+      }
+
+      function resetTimer() {
+        stopTimer();
+        timerSeconds = timerMode === 'pomodoro' ? countdownBaseSeconds : 0;
+        updateTimerUI();
+      }
+
+      // --- Export CSV / JSON ---
+      function exportCsv() {
+        if (state.entries.length === 0) {
+          showToast('Export karne ke liye koi data nahi hai.', 'info');
+          return;
+        }
+        const headers = ['Date', 'Category', 'Topic', 'Duration (Minutes)', 'Confidence', 'Day-3 Due', 'Day-3 Done', 'Day-7 Due', 'Day-7 Done', 'Notes'];
+        const rows = state.entries.map(e => [
+          e.date,
+          e.category,
+          `"${String(e.topic).replace(/"/g, '""')}"`,
+          e.durationMins,
+          e.confidence || 'Medium',
+          addDays(e.date, 3),
+          e.rev3Done ? 'Yes' : 'No',
+          addDays(e.date, 7),
+          e.rev7Done ? 'Yes' : 'No',
+          `"${String(e.notes || '').replace(/"/g, '""')}"`
+        ].join(','));
+        const blob = new Blob([[headers.join(','), ...rows].join('\n')], { type: 'text/csv;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `studytrack_log_${getTodayStr()}.csv`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast('CSV exported successfully!');
+      }
+
+      function exportJson() {
+        const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `studytrack_backup_${getTodayStr()}.json`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast('JSON backup saved!');
+      }
+
+      function loadDemoEntries() {
+        const today = getTodayStr();
+        state.entries = [
+          {
+            id: genId(),
+            date: addDays(today, -7),
+            category: 'Technical',
+            topic: 'OSI Model & TCP/IP Layers',
+            durationMins: 90,
+            notes: '7 layers functions & common ports (HTTP 80, HTTPS 443)',
+            confidence: 'Strong',
+            rev3Done: true,
+            rev7Done: false,
+            createdAt: Date.now() - 700000
+          },
+          {
+            id: genId(),
+            date: addDays(today, -3),
+            category: 'GK',
+            topic: 'Indian Polity — Fundamental Rights',
+            durationMins: 75,
+            notes: 'Articles 12 to 35, Writ types (Habeas Corpus, Mandamus)',
+            confidence: 'Medium',
+            rev3Done: false,
+            rev7Done: false,
+            createdAt: Date.now() - 300000
+          },
+          {
+            id: genId(),
+            date: addDays(today, -1),
+            category: 'Technical',
+            topic: 'SQL Joins & Indexing',
+            durationMins: 120,
+            notes: 'Inner, Left, Right, Self join practice + B-Tree basics',
+            confidence: 'Strong',
+            rev3Done: false,
+            rev7Done: false,
+            createdAt: Date.now() - 100000
+          },
+          {
+            id: genId(),
+            date: today,
+            category: 'GK',
+            topic: 'Current Affairs & Static Rivers',
+            durationMins: 60,
+            notes: 'Ganga & Brahmaputra tributaries revision',
+            confidence: 'Weak',
+            rev3Done: false,
+            rev7Done: false,
+            createdAt: Date.now()
+          }
+        ];
+        saveState();
+        render();
+        showToast('Demo entries loaded! Revisions tab check karein.');
+      }
+
+      // --- Event Wiring ---
+      function initEvents() {
+        document.getElementById('formDate').value = getTodayStr();
+        document.getElementById('settingGoalHours').value = (state.dailyGoalMins / 60).toFixed(1).replace(/\.0$/, '');
+
+        // Tabs (Desktop & Mobile Bottom Bar)
+        document.querySelectorAll('.nav-tab, .mobile-tab').forEach(btn => {
+          btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+        });
+
+        // Header Sync Pill
+        document.getElementById('btnSyncPill').addEventListener('click', () => {
+          document.getElementById('syncDbUrl').value = syncCfg.dbUrl || '';
+          document.getElementById('syncRoomKey').value = syncCfg.roomKey || '';
+          updateSyncUI();
+          document.getElementById('settingsModal').classList.remove('hidden');
+        });
+        document.getElementById('btnBannerGoRev').addEventListener('click', () => switchTab('revisions'));
+        document.getElementById('btnViewAllRevs').addEventListener('click', () => switchTab('revisions'));
+        document.getElementById('cardDueRevs').addEventListener('click', () => switchTab('revisions'));
+
+        // Category toggle buttons
+        document.querySelectorAll('.cat-toggle').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const cat = btn.dataset.cat;
+            document.getElementById('formCategory').value = cat;
+            document.querySelectorAll('.cat-toggle').forEach(b => {
+              const active = b.dataset.cat === cat;
+              b.className = active
+                ? `cat-toggle py-1.5 rounded-lg text-xs font-bold bg-white shadow-sm cursor-pointer transition ${cat === 'Technical' ? 'text-indigo-700' : 'text-teal-700'}`
+                : 'cat-toggle py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-slate-900 cursor-pointer transition';
+            });
+          });
+        });
+
+        // Preset minutes
+        document.querySelectorAll('.preset-min').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const total = Number(btn.dataset.mins);
+            document.getElementById('formHours').value = Math.floor(total / 60);
+            document.getElementById('formMinutes').value = total % 60;
+          });
+        });
+
+        document.getElementById('formDate').addEventListener('change', updateAutoRevPreview);
+
+        // Quick Log Submit
+        document.getElementById('quickLogForm').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const hrs = Math.max(0, Number(document.getElementById('formHours').value) || 0);
+          const mins = Math.max(0, Number(document.getElementById('formMinutes').value) || 0);
+          const durationMins = hrs * 60 + mins;
+          if (durationMins <= 0) {
+            showToast('Study time kam se kam 1 minute dalein.', 'error');
+            return;
+          }
+          const topic = document.getElementById('formTopic').value.trim();
+          if (!topic) {
+            showToast('Topic ka naam likhein.', 'error');
+            return;
+          }
+          addEntry({
+            date: document.getElementById('formDate').value || getTodayStr(),
+            category: document.getElementById('formCategory').value,
+            topic,
+            durationMins,
+            notes: document.getElementById('formNotes').value,
+            confidence: document.getElementById('formConfidence').value
+          });
+          document.getElementById('formTopic').value = '';
+          document.getElementById('formNotes').value = '';
+        });
+
+        // Header Add Modal
+        document.getElementById('btnQuickAddHeader').addEventListener('click', openNewModal);
+        document.getElementById('btnCloseEditModal').addEventListener('click', () => document.getElementById('editModal').classList.add('hidden'));
+        document.getElementById('btnCancelEdit').addEventListener('click', () => document.getElementById('editModal').classList.add('hidden'));
+
+        document.getElementById('modalLogForm').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const id = document.getElementById('editId').value;
+          const hrs = Math.max(0, Number(document.getElementById('editHours').value) || 0);
+          const mins = Math.max(0, Number(document.getElementById('editMinutes').value) || 0);
+          const durationMins = hrs * 60 + mins;
+          if (durationMins <= 0) {
+            showToast('Study time kam se kam 1 minute dalein.', 'error');
+            return;
+          }
+          const payload = {
+            category: document.getElementById('editCategory').value,
+            date: document.getElementById('editDate').value || getTodayStr(),
+            topic: document.getElementById('editTopic').value.trim(),
+            durationMins,
+            confidence: document.getElementById('editConfidence').value,
+            notes: document.getElementById('editNotes').value.trim()
+          };
+          if (!payload.topic) {
+            showToast('Topic name required hai.', 'error');
+            return;
+          }
+          if (id) {
+            const target = state.entries.find(item => item.id === id);
+            if (target) {
+              Object.assign(target, payload);
+              saveState();
+              render();
+              showToast('Entry updated!');
+            }
+          } else {
+            addEntry(payload);
+          }
+          document.getElementById('editModal').classList.add('hidden');
+        });
+
+        // Revision Filters
+        document.querySelectorAll('.rev-filter-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            revFilter = btn.dataset.revfilter;
+            document.querySelectorAll('.rev-filter-btn').forEach(b => {
+              const active = b.dataset.revfilter === revFilter;
+              b.className = active
+                ? 'rev-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-indigo-600 text-white cursor-pointer transition'
+                : 'rev-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-50 cursor-pointer transition';
+            });
+            renderRevisionsTab();
+            if (window.lucide && typeof window.lucide.createIcons === 'function') window.lucide.createIcons();
+          });
+        });
+
+        // Delegated click handlers for dynamic buttons
+        document.body.addEventListener('click', (e) => {
+          const revBtn = e.target.closest('[data-toggle-rev]');
+          if (revBtn) {
+            const [entryId, dayStr] = revBtn.dataset.toggleRev.split(':');
+            toggleRevision(entryId, Number(dayStr));
+            return;
+          }
+          const editBtn = e.target.closest('[data-edit-id]');
+          if (editBtn) {
+            openEditModal(editBtn.dataset.editId);
+            return;
+          }
+          const delBtn = e.target.closest('[data-delete-id]');
+          if (delBtn) {
+            const id = delBtn.dataset.deleteId;
+            const entry = state.entries.find(item => item.id === id);
+            openConfirm('Delete Entry?', `"${entry ? entry.topic : 'This entry'}" aur uske Day-3 / Day-7 reminders delete ho jayenge.`, 'Delete', () => {
+              state.entries = state.entries.filter(item => item.id !== id);
+              saveState();
+              render();
+              showToast('Entry deleted.', 'info');
+            });
+          }
+        });
+
+        // History Search & Filter
+        document.getElementById('historySearch').addEventListener('input', () => {
+          renderHistoryTab();
+          if (window.lucide && typeof window.lucide.createIcons === 'function') window.lucide.createIcons();
+        });
+        document.getElementById('historyCatFilter').addEventListener('change', () => {
+          renderHistoryTab();
+          if (window.lucide && typeof window.lucide.createIcons === 'function') window.lucide.createIcons();
+        });
+
+        // Calendar (.ics) & Browser Notifications
+        const triggerAllIcs = () => {
+          const pending = getAllRevisions().filter(r => !r.done);
+          downloadIcsFile(pending, `studytrack_reminders_${getTodayStr()}.ics`);
+        };
+        document.getElementById('btnDownloadAllIcs').addEventListener('click', triggerAllIcs);
+        document.getElementById('btnExportAllIcsRev').addEventListener('click', triggerAllIcs);
+
+        document.getElementById('btnEnableBrowserNotif').addEventListener('click', () => {
+          if (!('Notification' in window)) {
+            showToast('Browser notifications yahan supported nahi hain — Export Calendar (.ics) use karein.', 'info');
+            return;
+          }
+          try {
+            Notification.requestPermission().then((perm) => {
+              if (perm === 'granted') {
+                const dueCount = getAllRevisions().filter(r => r.status === 'today' || r.status === 'overdue').length;
+                new Notification('StudyTrack Pro Reminders Enabled', {
+                  body: dueCount > 0 ? `Aapke ${dueCount} Day-3/Day-7 revisions pending hain!` : 'Jab bhi revision due hoga, aapko yahan alert milega.'
+                });
+                showToast('Browser notifications enabled!');
+              } else {
+                showToast('Notification blocked. Phone alert ke liye Google Cal ya .ics export karein.', 'info');
+              }
+            }).catch(() => {
+              showToast('Preview mein browser alerts blocked hain — Export (.ics) best rahega.', 'info');
+            });
+          } catch (err) {
+            showToast('Phone alert ke liye Google Cal ya Export (.ics) use karein.', 'info');
+          }
+        });
+
+        // Sample Data
+        document.getElementById('btnLoadSample').addEventListener('click', loadDemoEntries);
+
+        // Exports
+        document.getElementById('btnExportCsv').addEventListener('click', exportCsv);
+        document.getElementById('btnExportJson').addEventListener('click', exportJson);
+
+        // Import JSON
+        document.getElementById('inputImportJson').addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            try {
+              const parsed = JSON.parse(String(reader.result));
+              if (parsed && Array.isArray(parsed.entries)) {
+                state.entries = parsed.entries;
+                if (parsed.dailyGoalMins) state.dailyGoalMins = Number(parsed.dailyGoalMins);
+                saveState();
+                render();
+                document.getElementById('settingsModal').classList.add('hidden');
+                showToast('Backup restored successfully!');
+              } else {
+                showToast('Invalid JSON backup format.', 'error');
+              }
+            } catch (err) {
+              showToast('File read nahi ho payi.', 'error');
+            }
+          };
+          reader.readAsText(file);
+          e.target.value = '';
+        });
+
+        // Settings Modal
+        document.getElementById('btnSettingsOpen').addEventListener('click', () => {
+          document.getElementById('settingGoalHours').value = (state.dailyGoalMins / 60).toFixed(1).replace(/\.0$/, '');
+          document.getElementById('syncDbUrl').value = syncCfg.dbUrl || '';
+          document.getElementById('syncRoomKey').value = syncCfg.roomKey || '';
+          updateSyncUI();
+          document.getElementById('settingsModal').classList.remove('hidden');
+        });
+
+        // Cloud Sync Buttons
+        document.getElementById('btnConnectSync').addEventListener('click', () => {
+          const url = (document.getElementById('syncDbUrl').value || '').trim();
+          const key = (document.getElementById('syncRoomKey').value || '').trim();
+          if (!/^https:\/\//i.test(url)) {
+            showToast('Valid https:// Firebase Realtime DB URL enter karein.', 'error');
+            return;
+          }
+          if (key.length < 3) {
+            showToast('Sync Code kam se kam 3 characters ka rakhein.', 'error');
+            return;
+          }
+          syncCfg = { dbUrl: url, roomKey: key };
+          saveSyncCfg();
+          pullFromCloud(false);
+        });
+        document.getElementById('btnPullSync').addEventListener('click', () => pullFromCloud(false));
+        document.getElementById('btnDisconnectSync').addEventListener('click', () => {
+          syncCfg = { dbUrl: '', roomKey: '' };
+          saveSyncCfg();
+          syncStatus = 'local';
+          updateSyncUI();
+          showToast('Cloud sync disconnected. Data local safe hai.', 'info');
+        });
+
+        // Quick Sync Code Copy / Paste
+        document.getElementById('btnCopySyncCode').addEventListener('click', () => {
+          const code = generateSyncCode();
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(code).then(() => {
+              showToast('Sync Code copied! Dusre device mein paste karein.');
+            }).catch(() => {
+              fallbackCopyText(code) ? showToast('Sync Code copied!') : showToast('Copy blocked — Export JSON use karein.', 'info');
+            });
+          } else {
+            fallbackCopyText(code) ? showToast('Sync Code copied!') : showToast('Copy blocked — Export JSON use karein.', 'info');
+          }
+        });
+        document.getElementById('btnTogglePasteBox').addEventListener('click', () => {
+          document.getElementById('pasteSyncBox').classList.toggle('hidden');
+        });
+        document.getElementById('btnApplySyncCode').addEventListener('click', () => {
+          try {
+            const parsed = decodeSyncCode(document.getElementById('inputSyncCode').value);
+            if (parsed && Array.isArray(parsed.entries)) {
+              state.entries = parsed.entries;
+              if (parsed.dailyGoalMins) state.dailyGoalMins = Number(parsed.dailyGoalMins);
+              state.updatedAt = Number(parsed.updatedAt) || Date.now();
+              saveState();
+              render();
+              document.getElementById('inputSyncCode').value = '';
+              document.getElementById('pasteSyncBox').classList.add('hidden');
+              document.getElementById('settingsModal').classList.add('hidden');
+              showToast('Sync Code se saara data update ho gaya!');
+            } else {
+              showToast('Invalid Sync Code.', 'error');
+            }
+          } catch (err) {
+            showToast('Sync Code galat hai ya incomplete hai.', 'error');
+          }
+        });
+        document.getElementById('btnCloseSettings').addEventListener('click', () => document.getElementById('settingsModal').classList.add('hidden'));
+        document.getElementById('btnSaveGoal').addEventListener('click', () => {
+          const hrs = Math.max(0.5, Math.min(16, Number(document.getElementById('settingGoalHours').value) || 4));
+          state.dailyGoalMins = Math.round(hrs * 60);
+          saveState();
+          render();
+          showToast(`Daily goal updated to ${formatMins(state.dailyGoalMins)}!`);
+        });
+
+        document.getElementById('btnOpenResetConfirm').addEventListener('click', () => {
+          document.getElementById('settingsModal').classList.add('hidden');
+          openConfirm('Clear All Data?', 'Saari Technical/GK study history aur revision reminders delete ho jayenge.', 'Clear All', () => {
+            state.entries = [];
+            saveState();
+            render();
+            showToast('All data cleared.', 'info');
+          });
+        });
+
+        // Confirm Modal
+        document.getElementById('btnConfirmCancel').addEventListener('click', () => {
+          pendingConfirmCallback = null;
+          document.getElementById('confirmModal').classList.add('hidden');
+        });
+        document.getElementById('btnConfirmOk').addEventListener('click', () => {
+          const cb = pendingConfirmCallback;
+          pendingConfirmCallback = null;
+          document.getElementById('confirmModal').classList.add('hidden');
+          if (typeof cb === 'function') cb();
+        });
+
+        // Focus Timer Events
+        document.querySelectorAll('.timer-mode-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            stopTimer();
+            timerMode = btn.dataset.tmode;
+            document.querySelectorAll('.timer-mode-btn').forEach(b => {
+              const active = b.dataset.tmode === timerMode;
+              b.className = active
+                ? 'timer-mode-btn px-4 py-1.5 rounded-lg text-xs font-bold bg-white text-indigo-700 shadow-sm cursor-pointer transition'
+                : 'timer-mode-btn px-4 py-1.5 rounded-lg text-xs font-bold text-slate-600 cursor-pointer transition';
+            });
+            document.getElementById('countdownPresets').classList.toggle('hidden', timerMode !== 'pomodoro');
+            timerSeconds = timerMode === 'pomodoro' ? countdownBaseSeconds : 0;
+            updateTimerUI();
+          });
+        });
+
+        document.querySelectorAll('.cd-preset').forEach(btn => {
+          btn.addEventListener('click', () => {
+            stopTimer();
+            countdownBaseSeconds = Number(btn.dataset.cd) * 60;
+            timerSeconds = countdownBaseSeconds;
+            updateTimerUI();
+          });
+        });
+
+        document.getElementById('btnTimerStartPause').addEventListener('click', startPauseTimer);
+        document.getElementById('btnTimerReset').addEventListener('click', resetTimer);
+        document.getElementById('btnTimerSaveLog').addEventListener('click', () => {
+          const topic = document.getElementById('timerTopic').value.trim();
+          if (!topic) {
+            showToast('Pehle topic ka naam enter karein.', 'error');
+            return;
+          }
+          const elapsedSec = timerMode === 'stopwatch' ? timerSeconds : (countdownBaseSeconds - timerSeconds);
+          const mins = Math.max(1, Math.round(elapsedSec / 60));
+          if (elapsedSec < 30) {
+            showToast('Kam se kam 30 seconds timer chalayein ya manually log karein.', 'info');
+            return;
+          }
+          addEntry({
+            date: getTodayStr(),
+            category: document.getElementById('timerCat').value,
+            topic,
+            durationMins: mins,
+            notes: `Logged via Focus Timer (${formatTimerDisplay(elapsedSec)})`,
+            confidence: 'Medium'
+          });
+          document.getElementById('timerTopic').value = '';
+          resetTimer();
+          switchTab('dashboard');
+        });
+      }
+
+      // Initialize
+      loadState();
+      initEvents();
+      updateSyncUI();
+      render();
+      updateTimerUI();
+      if (getCleanSyncEndpoint()) {
+        pullFromCloud(true);
+      }
+    })();
+  </script>
+</body>
+</html>
